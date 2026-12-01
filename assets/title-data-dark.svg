@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70" role="img" aria-label="مصدر البيانات">
+<title>مصدر البيانات</title>
+<path d="M990 35 L980 25 L970 35 L980 45 Z" fill="#c8945f"/>
+<text x="955" y="45" text-anchor="start" direction="rtl" font-family="'Segoe UI', Tahoma, 'Noto Naskh Arabic', 'Geeza Pro', sans-serif" font-size="30" font-weight="700" fill="#ece3d0">مصدر البيانات</text>
+<text x="10" y="44" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#a39a8a">The source</text>
+<line x1="10" y1="62" x2="990" y2="62" stroke="#2b2733"/>
+</svg>
