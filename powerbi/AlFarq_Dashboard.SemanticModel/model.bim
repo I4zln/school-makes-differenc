@@ -1,0 +1,302 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "StudentsData",
+        "lineageTag": "0c817288-2320-4b85-a32b-f95e047c3fcd",
+        "columns": [
+          {
+            "name": "رقم الطالب",
+            "dataType": "string",
+            "sourceColumn": "رقم الطالب",
+            "summarizeBy": "none",
+            "lineageTag": "f3ff574b-0ea5-4de8-839a-ce93a9c22a45"
+          },
+          {
+            "name": "المدرسة",
+            "dataType": "string",
+            "sourceColumn": "المدرسة",
+            "summarizeBy": "none",
+            "lineageTag": "fbb344ee-1cfa-4a99-a7aa-58c45c0e6387"
+          },
+          {
+            "name": "رمز المدرسة",
+            "dataType": "string",
+            "sourceColumn": "رمز المدرسة",
+            "summarizeBy": "none",
+            "lineageTag": "fc997f3c-ffc8-4fc3-b980-9ee8e04b40dc"
+          },
+          {
+            "name": "الجنس",
+            "dataType": "string",
+            "sourceColumn": "الجنس",
+            "summarizeBy": "none",
+            "lineageTag": "26724057-21eb-4b84-9c7b-5c1bd6947126"
+          },
+          {
+            "name": "العمر",
+            "dataType": "int64",
+            "sourceColumn": "العمر",
+            "summarizeBy": "none",
+            "lineageTag": "9d6790b2-c424-405d-b5d1-7057f2af85da"
+          },
+          {
+            "name": "السكن",
+            "dataType": "string",
+            "sourceColumn": "السكن",
+            "summarizeBy": "none",
+            "lineageTag": "6e3be7f1-9f08-4813-9557-53875fc51fa7"
+          },
+          {
+            "name": "تعليم الأم",
+            "dataType": "string",
+            "sourceColumn": "تعليم الأم",
+            "summarizeBy": "none",
+            "lineageTag": "6890bdd1-2137-42ea-9352-9003ea348bcc"
+          },
+          {
+            "name": "تعليم الأم (رقم)",
+            "dataType": "int64",
+            "sourceColumn": "تعليم الأم (رقم)",
+            "summarizeBy": "none",
+            "lineageTag": "80717662-f6ee-4fd8-a9c1-e06e4cb9b629"
+          },
+          {
+            "name": "سبب اختيار المدرسة",
+            "dataType": "string",
+            "sourceColumn": "سبب اختيار المدرسة",
+            "summarizeBy": "none",
+            "lineageTag": "547d2360-2abf-4423-acca-365060000f62"
+          },
+          {
+            "name": "وقت التنقل",
+            "dataType": "string",
+            "sourceColumn": "وقت التنقل",
+            "summarizeBy": "none",
+            "lineageTag": "8167d58c-a75e-4428-a3df-25afef15d234"
+          },
+          {
+            "name": "وقت المذاكرة الأسبوعي",
+            "dataType": "string",
+            "sourceColumn": "وقت المذاكرة الأسبوعي",
+            "summarizeBy": "none",
+            "lineageTag": "1876ba85-efd7-4efa-a617-e8ad4d9b1402"
+          },
+          {
+            "name": "وقت المذاكرة (رقم)",
+            "dataType": "int64",
+            "sourceColumn": "وقت المذاكرة (رقم)",
+            "summarizeBy": "none",
+            "lineageTag": "1c6d94fe-15be-480d-8470-82fd65cfc6b8"
+          },
+          {
+            "name": "رسوب سابق (عدد)",
+            "dataType": "int64",
+            "sourceColumn": "رسوب سابق (عدد)",
+            "summarizeBy": "none",
+            "lineageTag": "3a4fdee4-43e3-47ae-ae9f-6bbe8b3f9db2"
+          },
+          {
+            "name": "لديه رسوب سابق",
+            "dataType": "string",
+            "sourceColumn": "لديه رسوب سابق",
+            "summarizeBy": "none",
+            "lineageTag": "cd6f16e9-77a2-4d24-a7cf-e77ae3d6a6b8"
+          },
+          {
+            "name": "دعم مدرسي إضافي",
+            "dataType": "string",
+            "sourceColumn": "دعم مدرسي إضافي",
+            "summarizeBy": "none",
+            "lineageTag": "bb6d85b1-8f22-4702-b376-ee8dac370a08"
+          },
+          {
+            "name": "دعم أسري",
+            "dataType": "string",
+            "sourceColumn": "دعم أسري",
+            "summarizeBy": "none",
+            "lineageTag": "f416dbf0-8a69-41d1-b9eb-08ac7cc93da4"
+          },
+          {
+            "name": "دروس خصوصية مدفوعة",
+            "dataType": "string",
+            "sourceColumn": "دروس خصوصية مدفوعة",
+            "summarizeBy": "none",
+            "lineageTag": "1f65c0b1-1838-41ad-916c-2b1809b519cb"
+          },
+          {
+            "name": "أنشطة لا صفية",
+            "dataType": "string",
+            "sourceColumn": "أنشطة لا صفية",
+            "summarizeBy": "none",
+            "lineageTag": "81512923-0446-441c-8c01-42a58ca42268"
+          },
+          {
+            "name": "يطمح للتعليم العالي",
+            "dataType": "string",
+            "sourceColumn": "يطمح للتعليم العالي",
+            "summarizeBy": "none",
+            "lineageTag": "9b8319b0-1f41-4ea9-a896-427e5e385195"
+          },
+          {
+            "name": "إنترنت بالمنزل",
+            "dataType": "string",
+            "sourceColumn": "إنترنت بالمنزل",
+            "summarizeBy": "none",
+            "lineageTag": "0ce92e91-1112-42b6-8705-0a35475bd16a"
+          },
+          {
+            "name": "الغياب (أيام)",
+            "dataType": "int64",
+            "sourceColumn": "الغياب (أيام)",
+            "summarizeBy": "none",
+            "lineageTag": "da9fd6b5-74f5-4b58-a313-3932767cddb6"
+          },
+          {
+            "name": "فئة الغياب",
+            "dataType": "string",
+            "sourceColumn": "فئة الغياب",
+            "summarizeBy": "none",
+            "lineageTag": "85a6d05d-bf36-454c-b64b-8366cab9e304"
+          },
+          {
+            "name": "درجة الفترة 1",
+            "dataType": "int64",
+            "sourceColumn": "درجة الفترة 1",
+            "summarizeBy": "none",
+            "lineageTag": "c95d950f-7b32-4dc5-9543-ffe43fa73772"
+          },
+          {
+            "name": "درجة الفترة 2",
+            "dataType": "int64",
+            "sourceColumn": "درجة الفترة 2",
+            "summarizeBy": "none",
+            "lineageTag": "09968ae0-6c42-42e3-a31f-b2bfc005646f"
+          },
+          {
+            "name": "الدرجة النهائية",
+            "dataType": "int64",
+            "sourceColumn": "الدرجة النهائية",
+            "summarizeBy": "none",
+            "lineageTag": "ce07c2a4-67f7-48f2-ba7b-1384d3747dc9"
+          },
+          {
+            "name": "حالة الإكمال",
+            "dataType": "string",
+            "sourceColumn": "حالة الإكمال",
+            "summarizeBy": "none",
+            "lineageTag": "fbd7d8aa-4b1b-4d61-9bb9-d78d01c568f2"
+          },
+          {
+            "name": "النتيجة",
+            "dataType": "string",
+            "sourceColumn": "النتيجة",
+            "summarizeBy": "none",
+            "lineageTag": "7512db6a-e7d2-4d47-a6de-8441fe6a8ff1"
+          },
+          {
+            "name": "فئة الأداء",
+            "dataType": "string",
+            "sourceColumn": "فئة الأداء",
+            "summarizeBy": "none",
+            "lineageTag": "228ab68f-1272-4797-afef-e5e3365e7291"
+          },
+          {
+            "name": "إنذار مبكر (الفترة 1 < 10)",
+            "dataType": "string",
+            "sourceColumn": "إنذار مبكر (الفترة 1 < 10)",
+            "summarizeBy": "none",
+            "lineageTag": "7d47ff40-9f81-4241-a03b-a1bc3370a5ba"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "StudentsData",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(Binary.Decompress(Binary.FromText(\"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\", BinaryEncoding.Base64), Compression.Deflate), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"رقم الطالب\", type text}, {\"المدرسة\", type text}, {\"رمز المدرسة\", type text}, {\"الجنس\", type text}, {\"العمر\", Int64.Type}, {\"السكن\", type text}, {\"تعليم الأم\", type text}, {\"تعليم الأم (رقم)\", Int64.Type}, {\"سبب اختيار المدرسة\", type text}, {\"وقت التنقل\", type text}, {\"وقت المذاكرة الأسبوعي\", type text}, {\"وقت المذاكرة (رقم)\", Int64.Type}, {\"رسوب سابق (عدد)\", Int64.Type}, {\"لديه رسوب سابق\", type text}, {\"دعم مدرسي إضافي\", type text}, {\"دعم أسري\", type text}, {\"دروس خصوصية مدفوعة\", type text}, {\"أنشطة لا صفية\", type text}, {\"يطمح للتعليم العالي\", type text}, {\"إنترنت بالمنزل\", type text}, {\"الغياب (أيام)\", Int64.Type}, {\"فئة الغياب\", type text}, {\"درجة الفترة 1\", Int64.Type}, {\"درجة الفترة 2\", Int64.Type}, {\"الدرجة النهائية\", Int64.Type}, {\"حالة الإكمال\", type text}, {\"النتيجة\", type text}, {\"فئة الأداء\", type text}, {\"إنذار مبكر (الفترة 1 < 10)\", type text}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Students",
+            "expression": "COUNTROWS('StudentsData')",
+            "formatString": "0",
+            "lineageTag": "900b4318-21a5-4e70-aa40-a4a1b4111afe"
+          },
+          {
+            "name": "Completed",
+            "expression": "CALCULATE([Students], 'StudentsData'[حالة الإكمال] = \"أكمل\")",
+            "formatString": "0",
+            "lineageTag": "4dfd15ae-863a-4e02-9002-046afa2c482f"
+          },
+          {
+            "name": "Avg Final Grade",
+            "expression": "CALCULATE(AVERAGE('StudentsData'[الدرجة النهائية]), 'StudentsData'[حالة الإكمال] = \"أكمل\")",
+            "formatString": "0.00",
+            "lineageTag": "2590f928-0914-4dd7-a64f-bb6fd2e0a372"
+          },
+          {
+            "name": "Pass Rate",
+            "expression": "DIVIDE(CALCULATE([Students], 'StudentsData'[النتيجة] = \"ناجح\"), [Completed])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "4fc5aaf8-e4d4-4d64-ac43-a7e18189ef98"
+          },
+          {
+            "name": "Fail Rate",
+            "expression": "DIVIDE(CALCULATE([Students], 'StudentsData'[النتيجة] = \"راسب\"), [Completed])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "d7a74bb6-4ffb-463f-a2ff-817aea2f8a6e"
+          },
+          {
+            "name": "Non-Completion Rate",
+            "expression": "DIVIDE(CALCULATE([Students], 'StudentsData'[حالة الإكمال] = \"لم يكمل\"), [Students])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "d0f19999-afdc-4773-bc03-a7cddb16245e"
+          },
+          {
+            "name": "Prior Failure Share",
+            "expression": "DIVIDE(CALCULATE([Completed], 'StudentsData'[لديه رسوب سابق] = \"نعم\"), [Completed])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "1c5d75ae-b30a-4716-8dd4-b4f5686cffab"
+          },
+          {
+            "name": "Early Warning Share",
+            "expression": "DIVIDE(CALCULATE([Completed], 'StudentsData'[إنذار مبكر (الفترة 1 < 10)] = \"نعم\"), [Completed])",
+            "formatString": "0.0%;-0.0%;0.0%",
+            "lineageTag": "31d767b8-b448-49ef-9a21-bcbfae296dc6"
+          },
+          {
+            "name": "School Gap (GP - MS)",
+            "expression": "CALCULATE([Avg Final Grade], 'StudentsData'[رمز المدرسة] = \"GP\") - CALCULATE([Avg Final Grade], 'StudentsData'[رمز المدرسة] = \"MS\")",
+            "formatString": "0.00",
+            "lineageTag": "f73d1755-8410-4adb-9002-74f892b2f79e"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"StudentsData\"]"
+      }
+    ]
+  }
+}

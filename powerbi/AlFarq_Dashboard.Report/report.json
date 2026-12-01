@@ -1,0 +1,227 @@
+{
+ "config": "{\"version\": \"5.43\", \"themeCollection\": {\"customTheme\": {\"name\": \"AlFarq_Theme.json\", \"version\": \"5.43\", \"type\": 1}}, \"activeSectionIndex\": 0}",
+ "layoutOptimization": 0,
+ "resourcePackages": [
+  {
+   "resourcePackage": {
+    "name": "RegisteredResources",
+    "type": 1,
+    "items": [
+     {
+      "name": "AlFarq_Theme.json",
+      "path": "AlFarq_Theme.json",
+      "type": 202
+     }
+    ],
+    "disabled": false
+   }
+  }
+ ],
+ "sections": [
+  {
+   "name": "ReportSection1",
+   "displayName": "الصورة العامة",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720,
+   "ordinal": 0,
+   "visualContainers": [
+    {
+     "x": 1024,
+     "y": 20,
+     "z": 1000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v001\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1024, \"y\": 20, \"z\": 1000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.رمز المدرسة\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رمز المدرسة\"}, \"Name\": \"StudentsData.رمز المدرسة\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'رمز المدرسة'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 776,
+     "y": 20,
+     "z": 2000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v002\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 776, \"y\": 20, \"z\": 2000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.الجنس\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"الجنس\"}, \"Name\": \"StudentsData.الجنس\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'الجنس'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 528,
+     "y": 20,
+     "z": 3000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v003\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 528, \"y\": 20, \"z\": 3000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.السكن\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"السكن\"}, \"Name\": \"StudentsData.السكن\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'السكن'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 280,
+     "y": 20,
+     "z": 4000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v004\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 280, \"y\": 20, \"z\": 4000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.لديه رسوب سابق\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"لديه رسوب سابق\"}, \"Name\": \"StudentsData.لديه رسوب سابق\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'لديه رسوب سابق'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 32,
+     "y": 20,
+     "z": 5000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v005\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 32, \"y\": 20, \"z\": 5000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.يطمح للتعليم العالي\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"يطمح للتعليم العالي\"}, \"Name\": \"StudentsData.يطمح للتعليم العالي\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'يطمح للتعليم العالي'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 960,
+     "y": 110,
+     "z": 6000,
+     "width": 300,
+     "height": 130,
+     "config": "{\"name\": \"v006\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 960, \"y\": 110, \"z\": 6000, \"width\": 300, \"height\": 130}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.Avg Final Grade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Avg Final Grade\"}, \"Name\": \"StudentsData.Avg Final Grade\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'متوسط الدرجة النهائية (من 20)'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 640,
+     "y": 110,
+     "z": 7000,
+     "width": 300,
+     "height": 130,
+     "config": "{\"name\": \"v007\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 110, \"z\": 7000, \"width\": 300, \"height\": 130}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.Pass Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Pass Rate\"}, \"Name\": \"StudentsData.Pass Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'نسبة النجاح'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 320,
+     "y": 110,
+     "z": 8000,
+     "width": 300,
+     "height": 130,
+     "config": "{\"name\": \"v008\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 320, \"y\": 110, \"z\": 8000, \"width\": 300, \"height\": 130}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.Non-Completion Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Non-Completion Rate\"}, \"Name\": \"StudentsData.Non-Completion Rate\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'نسبة عدم إكمال الاختبار'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 20,
+     "y": 110,
+     "z": 9000,
+     "width": 280,
+     "height": 130,
+     "config": "{\"name\": \"v009\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 110, \"z\": 9000, \"width\": 280, \"height\": 130}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.Students\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Students\"}, \"Name\": \"StudentsData.Students\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'عدد الطلاب'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 660,
+     "y": 260,
+     "z": 10000,
+     "width": 600,
+     "height": 440,
+     "config": "{\"name\": \"v010\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 660, \"y\": 260, \"z\": 10000, \"width\": 600, \"height\": 440}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"StudentsData.رمز المدرسة\"}], \"Y\": [{\"queryRef\": \"StudentsData.Avg Final Grade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رمز المدرسة\"}, \"Name\": \"StudentsData.رمز المدرسة\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Avg Final Grade\"}, \"Name\": \"StudentsData.Avg Final Grade\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'متوسط الدرجة النهائية حسب المدرسة'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 20,
+     "y": 260,
+     "z": 11000,
+     "width": 620,
+     "height": 440,
+     "config": "{\"name\": \"v011\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 260, \"z\": 11000, \"width\": 620, \"height\": 440}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"StudentsData.فئة الأداء\"}], \"Y\": [{\"queryRef\": \"StudentsData.Students\"}], \"Series\": [{\"queryRef\": \"StudentsData.رمز المدرسة\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"فئة الأداء\"}, \"Name\": \"StudentsData.فئة الأداء\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Students\"}, \"Name\": \"StudentsData.Students\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رمز المدرسة\"}, \"Name\": \"StudentsData.رمز المدرسة\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'توزيع فئات الأداء حسب المدرسة'\"}}}}}]}}}",
+     "filters": "[]"
+    }
+   ],
+   "filters": "[]",
+   "config": "{}"
+  },
+  {
+   "name": "ReportSection2",
+   "displayName": "لماذا؟",
+   "displayOption": 1,
+   "width": 1280,
+   "height": 720,
+   "ordinal": 1,
+   "visualContainers": [
+    {
+     "x": 1024,
+     "y": 20,
+     "z": 12000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v012\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1024, \"y\": 20, \"z\": 12000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.رمز المدرسة\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رمز المدرسة\"}, \"Name\": \"StudentsData.رمز المدرسة\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'رمز المدرسة'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 776,
+     "y": 20,
+     "z": 13000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v013\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 776, \"y\": 20, \"z\": 13000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.الجنس\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"الجنس\"}, \"Name\": \"StudentsData.الجنس\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'الجنس'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 528,
+     "y": 20,
+     "z": 14000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v014\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 528, \"y\": 20, \"z\": 14000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.السكن\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"السكن\"}, \"Name\": \"StudentsData.السكن\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'السكن'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 280,
+     "y": 20,
+     "z": 15000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v015\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 280, \"y\": 20, \"z\": 15000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.لديه رسوب سابق\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"لديه رسوب سابق\"}, \"Name\": \"StudentsData.لديه رسوب سابق\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'لديه رسوب سابق'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 32,
+     "y": 20,
+     "z": 16000,
+     "width": 236,
+     "height": 70,
+     "config": "{\"name\": \"v016\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 32, \"y\": 20, \"z\": 16000, \"width\": 236, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"StudentsData.يطمح للتعليم العالي\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"يطمح للتعليم العالي\"}, \"Name\": \"StudentsData.يطمح للتعليم العالي\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'يطمح للتعليم العالي'\"}}}}}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 660,
+     "y": 110,
+     "z": 17000,
+     "width": 600,
+     "height": 290,
+     "config": "{\"name\": \"v017\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 660, \"y\": 110, \"z\": 17000, \"width\": 600, \"height\": 290}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"StudentsData.رسوب سابق (عدد)\"}], \"Y\": [{\"queryRef\": \"StudentsData.Avg Final Grade\"}], \"Series\": [{\"queryRef\": \"StudentsData.رمز المدرسة\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رسوب سابق (عدد)\"}, \"Name\": \"StudentsData.رسوب سابق (عدد)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Avg Final Grade\"}, \"Name\": \"StudentsData.Avg Final Grade\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رمز المدرسة\"}, \"Name\": \"StudentsData.رمز المدرسة\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'المتوسط حسب عدد مرات الرسوب السابق'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 20,
+     "y": 110,
+     "z": 18000,
+     "width": 620,
+     "height": 290,
+     "config": "{\"name\": \"v018\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 110, \"z\": 18000, \"width\": 620, \"height\": 290}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"StudentsData.يطمح للتعليم العالي\"}], \"Y\": [{\"queryRef\": \"StudentsData.Avg Final Grade\"}], \"Series\": [{\"queryRef\": \"StudentsData.رمز المدرسة\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"يطمح للتعليم العالي\"}, \"Name\": \"StudentsData.يطمح للتعليم العالي\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Avg Final Grade\"}, \"Name\": \"StudentsData.Avg Final Grade\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"رمز المدرسة\"}, \"Name\": \"StudentsData.رمز المدرسة\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'المتوسط حسب الطموح للتعليم العالي'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 660,
+     "y": 420,
+     "z": 19000,
+     "width": 600,
+     "height": 280,
+     "config": "{\"name\": \"v019\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 660, \"y\": 420, \"z\": 19000, \"width\": 600, \"height\": 280}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"StudentsData.وقت المذاكرة الأسبوعي\"}], \"Y\": [{\"queryRef\": \"StudentsData.Avg Final Grade\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"وقت المذاكرة الأسبوعي\"}, \"Name\": \"StudentsData.وقت المذاكرة الأسبوعي\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Avg Final Grade\"}, \"Name\": \"StudentsData.Avg Final Grade\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'المتوسط حسب وقت المذاكرة'\"}}}}}]}}}",
+     "filters": "[]"
+    },
+    {
+     "x": 20,
+     "y": 420,
+     "z": 20000,
+     "width": 620,
+     "height": 280,
+     "config": "{\"name\": \"v020\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 20, \"y\": 420, \"z\": 20000, \"width\": 620, \"height\": 280}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"StudentsData.إنذار مبكر (الفترة 1 < 10)\"}], \"Columns\": [{\"queryRef\": \"StudentsData.النتيجة\"}], \"Values\": [{\"queryRef\": \"StudentsData.Students\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"StudentsData\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"إنذار مبكر (الفترة 1 < 10)\"}, \"Name\": \"StudentsData.إنذار مبكر (الفترة 1 < 10)\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"النتيجة\"}, \"Name\": \"StudentsData.النتيجة\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Students\"}, \"Name\": \"StudentsData.Students\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'الإنذار المبكر: درجة الفترة 1 مقابل النتيجة'\"}}}}}]}}}",
+     "filters": "[]"
+    }
+   ],
+   "filters": "[]",
+   "config": "{}"
+  }
+ ],
+ "filters": "[]"
+}
