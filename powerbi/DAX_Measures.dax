@@ -1,0 +1,31 @@
+// جدول البيانات في Power BI اسمه: StudentsData  (من ورقة "البيانات" في ملف Excel)
+
+Students = COUNTROWS ( StudentsData )
+
+Completed = CALCULATE ( [Students], StudentsData[حالة الإكمال] = "أكمل" )
+
+Avg Final Grade =
+CALCULATE ( AVERAGE ( StudentsData[الدرجة النهائية] ), StudentsData[حالة الإكمال] = "أكمل" )
+
+Pass Rate =
+DIVIDE ( CALCULATE ( [Students], StudentsData[النتيجة] = "ناجح" ), [Completed] )
+
+Non-Completion Rate =
+DIVIDE ( CALCULATE ( [Students], StudentsData[حالة الإكمال] = "لم يكمل" ), [Students] )
+
+Prior Failure Share =
+DIVIDE ( CALCULATE ( [Completed], StudentsData[لديه رسوب سابق] = "نعم" ), [Completed] )
+
+Early Warning Share =
+DIVIDE ( CALCULATE ( [Completed], StudentsData[إنذار مبكر (الفترة 1 < 10)] = "نعم" ), [Completed] )
+
+Fail Rate =
+DIVIDE ( CALCULATE ( [Students], StudentsData[النتيجة] = "راسب" ), [Completed] )
+
+Avg Grade GP =
+CALCULATE ( [Avg Final Grade], StudentsData[رمز المدرسة] = "GP" )
+
+Avg Grade MS =
+CALCULATE ( [Avg Final Grade], StudentsData[رمز المدرسة] = "MS" )
+
+School Gap (GP - MS) = [Avg Grade GP] - [Avg Grade MS]
